@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Privacy Policy - Extension Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 32px; }
+  .updated { color: #666; font-size: 14px; margin-bottom: 30px; }
+  ul { padding-left: 20px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; font-size: 14px; }
+  th { background: #f5f5f5; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — Extension Hub</h1>
+<p class="updated">Last updated: July 15, 2026</p>
+
+<p>Extension Hub ("the Extension") is developed by EvoluConsulting ("we", "us"). This Privacy Policy explains what data the Extension accesses, how it is used, and your choices.</p>
+
+<h2>1. Single Purpose</h2>
+<p>Extension Hub helps users process paperwork and information faster by summarizing Gmail messages, summarizing web articles, and extracting text/images from web pages using AI-powered tools.</p>
+
+<h2>2. What Data We Access</h2>
+<table>
+<tr><th>Feature</th><th>Data Accessed</th><th>Purpose</th></tr>
+<tr><td>Gmail Summarizer</td><td>Visible content of the email currently open in the active tab (subject, body text)</td><td>Generate an AI summary of the email</td></tr>
+<tr><td>Article Summarizer</td><td>Visible text content of the web page in the active tab</td><td>Generate an AI summary of the article</td></tr>
+<tr><td>Image Extraction</td><td>Images visible on the current page</td><td>Extract text/content from images using AI vision</td></tr>
+<tr><td>YouTube / GitHub PR support</td><td>Visible page content (video metadata, PR diff text)</td><td>Generate summaries relevant to that page type</td></tr>
+<tr><td>Account identifier</td><td>Company email address (user_id)</td><td>Track monthly usage quota per feature</td></tr>
+</table>
+
+<h2>3. How Data Is Processed</h2>
+<ul>
+  <li>Page content you choose to summarize/extract is sent securely to our backend workflow service (Dify) and underlying AI models (Gemini API) solely to generate the requested output.</li>
+  <li>We do not read or process page content unless you actively trigger a feature (e.g., clicking "Summarize").</li>
+  <li>Usage quota counters (feature usage counts per user per month) are stored temporarily in our server-side cache (Redis) and expire automatically each billing cycle.</li>
+  <li>Settings and feature toggles are stored locally in your browser using <code>chrome.storage</code> and are not transmitted to us unless required to sync your quota.</li>
+</ul>
+
+<h2>4. Data We Do NOT Do</h2>
+<ul>
+  <li>We do not sell or transfer user data to third parties, outside of the service providers strictly necessary to operate the Extension (e.g., our AI/workflow processing provider).</li>
+  <li>We do not use or transfer user data for purposes unrelated to the Extension's single purpose (summarization and content extraction).</li>
+  <li>We do not use or transfer user data to determine creditworthiness or for lending purposes.</li>
+  <li>We do not sell browsing history or personal data to advertisers.</li>
+</ul>
+
+<h2>5. Data Retention</h2>
+<p>Page content submitted for summarization is processed transiently and is not permanently stored by us beyond what is required to return the result. Usage quota counters are retained only for the current billing period.</p>
+
+<h2>6. Your Choices</h2>
+<ul>
+  <li>You can disable any feature at any time from the Extension's settings panel.</li>
+  <li>You can uninstall the Extension at any time, which removes all locally stored data.</li>
+  <li>You may contact us to request deletion of any server-side account data associated with your email.</li>
+</ul>
+
+<h2>7. Contact</h2>
+<p>For privacy questions or data deletion requests, contact: <strong>[your-support-email@domain.com]</strong></p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date.</p>
+
+</body>
+</html>
